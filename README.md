@@ -8,7 +8,7 @@
 
 图中底盘静止，LQI 控制钢球从中心滚到 +5 cm，回到中心后再滚到 −5 cm。下载 [interactive_panel.html](examples/interactive_panel.html) 后用浏览器打开，可拖动目标位置，切换 PID、LQI 和 ADRC。
 
-## 加速度前馈对比
+## 实验
 
 两组仿真各运行 30 秒，目标都在槽中央，LQI 参数和车体运动轨迹相同。加入模拟 IMU 前馈后，球位最大偏差从 12.927 cm 降至 0.693 cm。
 
