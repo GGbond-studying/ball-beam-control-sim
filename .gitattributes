@@ -1,0 +1,4 @@
+* -text
+*.png binary
+*.gif binary
+examples/** linguist-generated

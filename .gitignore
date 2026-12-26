@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.vscode/
+.idea/
+results/
+*.zip
+*.pdf
+*.log
+Thumbs.db
